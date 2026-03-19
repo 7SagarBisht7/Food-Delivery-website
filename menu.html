@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Crave | Menu</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <nav>
+        <div class="logo">Foodie.</div>
+        <ul class="nav-links">
+            <li><a href="index.html">← Back to Home</a></li>
+        </ul>
+        <div class="nav-right">
+            <div class="cart-icon" id="cart-icon">
+                🛒<span class="cart-count">0</span>
+            </div>
+            <div class="user-profile" id="user-greeting" style="font-weight: 600;">👋 Hi, Guest</div>
+        </div>
+    </nav>
+
+    <section class="menu">
+        <h2>What are you craving today?</h2>
+        <div class="grid" id="menu-grid">
+            </div>
+    </section>
+
+    <div class="cart-sidebar" id="cart-sidebar">
+        <h2>Your Cart</h2>
+        <div class="cart-items" id="cart-items">
+            </div>
+        <div class="cart-footer">
+            <h3>Total: $<span id="cart-total">0.00</span></h3>
+            <div class="cart-buttons">
+                <button id="close-cart">Close</button>
+                <button class="checkout-btn">Pay Now</button>
+            </div>
+        </div>
+    </div>
+
+    <div class="overlay" id="overlay"></div>
+
+    <script src="app.js"></script>
+</body>
+</html>
